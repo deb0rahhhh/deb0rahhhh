@@ -16,10 +16,10 @@ Here are some ideas to get you started:
 -->
 ### Hi, I'm Debby 👋
 
-Final year Computer Science and Mathematics student @ NTU, passionate about Applied Machine Learning and Data Science. I hope to secure a grad scheme in Data related roles for the upcoming 2027/2028 cohort.
+2nd year Computer Science and Mathematics student @ NTU, passionate about anything Data and how they help people or businesses that make real change in the world. I hope to secure any opportunity I can get in Data related roles. Specifically, I want to be a Data Engineer but I really do not mind what I do as long as it is data related.
 
-**Currently building:** a SQL & Database Architecture Externship with Breaking Games! 
-**Also:** brushing up my fundamentals in Python (Pandas, Numpy), reading Hands-On-ML in preparation for my dissertation on Probability Mechanics in games like Genshin Impact and Wuthering Waves.
+**Currently building:** a System Perfomance Monitor in Python 
+**Also:** brushing up my fundamentals in Python for Data Analysis, SQL, Excel/PowerBI and also learning how to build a full end-to-end pipeline.
 
 🎤 Fun fact: I sing, play guitar, and I'm a distant relative of a Nobel Prize winner!
 
